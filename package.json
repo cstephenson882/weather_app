@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.16",
+    "tailwindcss": "^4.1.16"
+  },
+  "scripts": {
+    "build:css": "tailwindcss -i ./base/static/base/src/input.css -o ./base/static/base/src/output.css",
+    "watch:css": "tailwindcss -i ./base/static/base/src/input.css -o ./base/static/base/src/output.css --watch"
+  }
+}
